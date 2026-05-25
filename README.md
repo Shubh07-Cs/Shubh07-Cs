@@ -57,7 +57,7 @@
 ---
 ## 📰 Latest Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [DocReader](https://github.com/Shubh07-Cs/DocReader/releases/tag/V0.1.0) in [Shubh07-Cs/DocReader](https://github.com/Shubh07-Cs/DocReader)
+1. 💪 Opened PR [#1](https://github.com/Shubh07-Cs/AI_Dungeon_Master/pull/1) in [Shubh07-Cs/AI_Dungeon_Master](https://github.com/Shubh07-Cs/AI_Dungeon_Master)
 <!--END_SECTION:activity-->
 ---
 ### 🏆 Achievements & Badges
