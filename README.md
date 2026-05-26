@@ -57,7 +57,7 @@
 ---
 ## 📰 Latest Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/Shubh07-Cs/AI_Dungeon_Master/pull/1) in [Shubh07-Cs/AI_Dungeon_Master](https://github.com/Shubh07-Cs/AI_Dungeon_Master)
+1. 🎉 Merged PR [#1](https://github.com/Shubh07-Cs/AI_Dungeon_Master/pull/1) in [Shubh07-Cs/AI_Dungeon_Master](https://github.com/Shubh07-Cs/AI_Dungeon_Master)
 <!--END_SECTION:activity-->
 ---
 ### 🏆 Achievements & Badges
