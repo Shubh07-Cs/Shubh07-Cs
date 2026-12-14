@@ -57,7 +57,7 @@
 ---
 ## 📰 Latest Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/Shubh07-Cs/simpcrick8/pull/2) in [Shubh07-Cs/simpcrick8](https://github.com/Shubh07-Cs/simpcrick8)
+1. 🎉 Merged PR [#5](https://github.com/Shubh07-Cs/simpcrick8/pull/5) in [Shubh07-Cs/simpcrick8](https://github.com/Shubh07-Cs/simpcrick8)
 <!--END_SECTION:activity-->
 ---
 ### 🏆 Achievements & Badges
