@@ -57,7 +57,7 @@
 ---
 ## 📰 Latest Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/Shubh07-Cs/simpcrick8/pull/5) in [Shubh07-Cs/simpcrick8](https://github.com/Shubh07-Cs/simpcrick8)
+1. 💪 Opened PR [#47](https://github.com/molylab/moly/pull/47) in [molylab/moly](https://github.com/molylab/moly)
 <!--END_SECTION:activity-->
 ---
 ### 🏆 Achievements & Badges
