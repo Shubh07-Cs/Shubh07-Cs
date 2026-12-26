@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Shubh07-Cs Push-Reactive PCB Grid">
+  <rect width="960" height="360" fill="#F3F6F4"/>
+  <rect x="18" y="18" width="924" height="324" rx="10" fill="none" stroke="#C9D8D2" stroke-width="1"/>
+
+  <text x="42" y="48" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4" font-weight="600" fill="#4E6B62">PCB REPOSITORY BUS · @Shubh07-Cs</text>
+  <text x="918" y="48" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#10B981">HOT TRACE: MOLY · TODAY</text>
+  <line x1="42" y1="62" x2="918" y2="62" stroke="#C9D8D2" stroke-width="1"/>
+
+  <!-- Copper traces + live packets -->
+  <path d="M 234 104 L 312 104 L 312 152 L 386 152" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="4.5" fill="#10B981" stroke="#FFFFFF" stroke-width="1.2">
+          <animateMotion dur="1.8s" repeatCount="indefinite" path="M 234 104 L 312 104 L 312 152 L 386 152"/>
+        </circle>
+        <circle r="3.5" fill="#34D399" opacity="0.85">
+          <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M 234 104 L 312 104 L 312 152 L 386 152"/>
+        </circle>
+  <path d="M 726 104 L 648 104 L 648 152 L 574 152" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.6" fill="#F59E0B" opacity="0.65">
+          <animateMotion dur="5.1s" repeatCount="indefinite" path="M 726 104 L 648 104 L 648 152 L 574 152"/>
+        </circle>
+  <path d="M 234 166 L 312 166 L 312 170 L 386 170" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.6" fill="#F59E0B" opacity="0.65">
+          <animateMotion dur="5.7s" repeatCount="indefinite" path="M 234 166 L 312 166 L 312 170 L 386 170"/>
+        </circle>
+  <path d="M 726 166 L 648 166 L 648 170 L 574 170" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.6" fill="#10B981" opacity="0.65">
+          <animateMotion dur="6.3s" repeatCount="indefinite" path="M 726 166 L 648 166 L 648 170 L 574 170"/>
+        </circle>
+  <path d="M 234 228 L 312 228 L 312 192 L 386 192" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.6" fill="#F59E0B" opacity="0.65">
+          <animateMotion dur="6.9s" repeatCount="indefinite" path="M 234 228 L 312 228 L 312 192 L 386 192"/>
+        </circle>
+  <path d="M 726 228 L 648 228 L 648 192 L 574 192" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.6" fill="#3B82F6" opacity="0.65">
+          <animateMotion dur="7.5s" repeatCount="indefinite" path="M 726 228 L 648 228 L 648 192 L 574 192"/>
+        </circle>
+  <path d="M 234 290 L 312 290 L 312 212 L 386 212" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.6" fill="#A855F7" opacity="0.65">
+          <animateMotion dur="8.1s" repeatCount="indefinite" path="M 234 290 L 312 290 L 312 212 L 386 212"/>
+        </circle>
+  <path d="M 726 290 L 648 290 L 648 212 L 574 212" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="2.6" fill="#EF4444" opacity="0.65">
+          <animateMotion dur="8.7s" repeatCount="indefinite" path="M 726 290 L 648 290 L 648 212 L 574 212"/>
+        </circle>
+
+  <!-- Central Profile Processor Core -->
+  <rect x="386" y="132" width="188" height="100" rx="10" fill="#10241E" stroke="#10B981" stroke-width="2.2"/>
+  <rect x="398" y="144" width="164" height="76" rx="6" fill="none" stroke="#10B981" stroke-width="0.9" stroke-dasharray="4 3" opacity="0.7"/>
+  <text x="480" y="169" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#6EE7B7">PROFILE CORE</text>
+  <text x="480" y="191" text-anchor="middle" font-family="'Bricolage Grotesque', 'DM Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">@Shubh07-Cs</text>
+  <text x="480" y="210" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94A3B8">8 CHIPS · AUTO-SYNC</text>
+
+  <!-- IC Chip Blocks -->
+  <g>
+      <rect x="52" y="80" width="182" height="48" rx="6" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+      <circle cx="68" cy="98" r="4.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.1s" repeatCount="indefinite"/>
+      </circle>
+      <text x="80" y="102" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">moly</text>
+      <text x="80" y="117" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#10B981">TypeScript · TODAY</text>
+    </g>
+  <g>
+      <rect x="726" y="80" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
+      <circle cx="742" cy="98" r="4.5" fill="#F59E0B">
+        
+      </circle>
+      <text x="754" y="102" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">Finteruck</text>
+      <text x="754" y="117" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">JavaScript · 2d AGO</text>
+    </g>
+  <g>
+      <rect x="52" y="142" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
+      <circle cx="68" cy="160" r="4.5" fill="#F59E0B">
+        
+      </circle>
+      <text x="80" y="164" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">LiveColab</text>
+      <text x="80" y="179" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">JavaScript · 7d AGO</text>
+    </g>
+  <g>
+      <rect x="726" y="142" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
+      <circle cx="742" cy="160" r="4.5" fill="#10B981">
+        
+      </circle>
+      <text x="754" y="164" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">BajajFin</text>
+      <text x="754" y="179" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">Python · 8d AGO</text>
+    </g>
+  <g>
+      <rect x="52" y="204" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
+      <circle cx="68" cy="222" r="4.5" fill="#F59E0B">
+        
+      </circle>
+      <text x="80" y="226" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">simpcrick8</text>
+      <text x="80" y="241" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">JavaScript · 9d AGO</text>
+    </g>
+  <g>
+      <rect x="726" y="204" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
+      <circle cx="742" cy="222" r="4.5" fill="#3B82F6">
+        
+      </circle>
+      <text x="754" y="226" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">HIMS</text>
+      <text x="754" y="241" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">TypeScript · 10d AGO</text>
+    </g>
+  <g>
+      <rect x="52" y="266" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
+      <circle cx="68" cy="284" r="4.5" fill="#A855F7">
+        
+      </circle>
+      <text x="80" y="288" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">DocReader</text>
+      <text x="80" y="303" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">Kotlin · 11d AGO</text>
+    </g>
+  <g>
+      <rect x="726" y="266" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
+      <circle cx="742" cy="284" r="4.5" fill="#EF4444">
+        
+      </circle>
+      <text x="754" y="288" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">EverydayAlly</text>
+      <text x="754" y="303" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">HTML · 11d AGO</text>
+    </g>
+
+  <text x="480" y="332" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#4E6B62">EVERY GIT PUSH ENERGIZES THAT CHIP &amp; ROUTES SIGNAL PACKETS INTO THE CORE</text>
+</svg>
