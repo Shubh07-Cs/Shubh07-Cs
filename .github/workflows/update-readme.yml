@@ -1,25 +1,40 @@
-name: Update README
+name: Daily 6-Theme Rotating Live README
 
 on:
   schedule:
-    - cron: "*/30 * * * *"  # every 30 minutes (adjust as you like)
+    # Swaps to the next theme every day at 00:05 UTC (05:35 IST)
+    - cron: '5 0 * * *'
+    # Refreshes repo activity every 6 hours so pushes stay live
+    - cron: '0 */6 * * *'
+  push:
+    branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  build:
-    name: Update this repo's README with recent activity
+  update-and-rotate:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
 
-      - name: Update activity section
-        uses: jamesgeorge007/github-activity-readme@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
         with:
-          COMMIT_MSG: "✨ updated activity in README"
-          MAX_LINES: 10
-          TARGET_FILE: README.md
+          node-version: '20'
+
+      - name: Fetch live repos, rebuild all 12 SVGs & rotate today README
+        env:
+          GH_USER: 'Shubh07-Cs'
+          DEFAULT_THEME: 'transit'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-all-sims.mjs --rotate
+
+      - name: Commit updated simulations & rotated README if changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/ readmes/ README.md
+          git diff --staged --quiet || (git commit -m "chore: refresh live README simulation" && git push)
