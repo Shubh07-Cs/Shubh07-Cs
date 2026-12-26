@@ -8,7 +8,7 @@
 
 <br>
 
-<sub><strong>Day 5 of 6 · Living Commit Skyline</strong> · Tomorrow: <strong>Push-Driven Neural Web</strong> · Latest push: <a href="https://github.com/Shubh07-Cs/moly"><strong>moly</strong></a> (TODAY) · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
+<sub><strong>Day 5 of 6 · Living Commit Skyline</strong> · Tomorrow: <strong>Push-Driven Neural Web</strong> · Latest push: <a href="https://github.com/Shubh07-Cs/Finteruck"><strong>Finteruck</strong></a> (2d AGO) · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
 
 ### About
 
@@ -20,12 +20,12 @@ Currently building **Hospital IMS & applied AI experiments**.
 
 | Repository | Summary | Stack | Last Push |
 | :--- | :--- | :--- | :--- |
-| [**moly**](https://github.com/Shubh07-Cs/moly) | Open-source agentic development environment (ADE). | `TypeScript` | TODAY |
-| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active JavaScript repository pushed 2 days ago. | `JavaScript` | 2d AGO |
-| [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two dashboards, one shared real-time writing stage. | `JavaScript` | 7d AGO |
-| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | Semantic search system built with LLMs for Bajaj Finserv. | `Python` | 8d AGO |
-| [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game built with the MERN stack. | `JavaScript` | 9d AGO |
-| [**Hospital-Information-Management-System**](https://github.com/Shubh07-Cs/Hospital-Information-Management-System) | Hospital patient journey MVP: booking, beds, billing & discharge. | `TypeScript` | 10d AGO |
+| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 2d AGO |
+| [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 7d AGO |
+| [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 7d AGO |
+| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 7d AGO |
+| [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 9d AGO |
+| [**Hospital-Information-Management-System**](https://github.com/Shubh07-Cs/Hospital-Information-Management-System) | a working MVP of a Hospital Information Management System (HIMS) that supports the patient | `TypeScript` | 10d AGO |
 
 <details>
 <summary><strong>Stack, Links &amp; Contact</strong></summary>

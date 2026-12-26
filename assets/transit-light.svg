@@ -1,124 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Shubh07-Cs Repo Transit Metro Map">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
   <rect width="960" height="360" fill="#F6F3EC"/>
   <rect x="18" y="18" width="924" height="324" rx="10" fill="none" stroke="#DDD7C9" stroke-width="1"/>
-
-  <!-- Top editorial bar -->
   <text x="42" y="48" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4" font-weight="600" fill="#66635B">UNIVERSAL TRANSIT MAP · @Shubh07-Cs</text>
-  <text x="918" y="48" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#D9381E">LATEST PUSH: MOLY · TODAY</text>
+  <text x="918" y="48" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#D9381E">LATEST PUSH: FINTERUCK · 2d AGO</text>
   <line x1="42" y1="62" x2="918" y2="62" stroke="#DDD7C9" stroke-width="1"/>
-
-  <!-- Metro Map Field -->
   <rect x="42" y="78" width="608" height="224" rx="8" fill="#FFFFFF" stroke="#DDD7C9" stroke-width="1"/>
-
-  <!-- Subtle architectural grid -->
-  <g stroke="#EFEBE0" stroke-width="1">
-    <line x1="160" y1="78" x2="160" y2="302"/>
-    <line x1="280" y1="78" x2="280" y2="302"/>
-    <line x1="400" y1="78" x2="400" y2="302"/>
-    <line x1="520" y1="78" x2="520" y2="302"/>
-    <line x1="42" y1="150" x2="650" y2="150"/>
-    <line x1="42" y1="226" x2="650" y2="226"/>
-  </g>
-
-  <!-- Metro lines -->
-  <path d="M 72 122 L 454 122 L 560 112" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-  <path d="M 92 266 L 548 266 L 598 232" fill="none" stroke="#D97706" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-  <path d="M 140 186 L 560 186" fill="none" stroke="#059669" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-  <path d="M 356 122 L 356 266" fill="none" stroke="#181816" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
-
-  <!-- Animated express trains gliding along lines -->
-  <circle r="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5">
-    <animateMotion dur="5.5s" repeatCount="indefinite" path="M 72 122 L 454 122 L 560 112"/>
-  </circle>
-  <circle r="5" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5">
-    <animateMotion dur="6.8s" repeatCount="indefinite" path="M 598 232 L 548 266 L 92 266"/>
-  </circle>
-  <circle r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2.5">
-    <animateMotion dur="4.9s" repeatCount="indefinite" path="M 140 186 L 560 186"/>
-  </circle>
-
-  <!-- Express route beam targeting the latest pushed station -->
-  <line x1="356" y1="186" x2="118" y2="122" stroke="#D9381E" stroke-width="2.2" stroke-dasharray="5 5" opacity="0.85">
-    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.1s" repeatCount="indefinite"/>
-  </line>
-
-  <!-- Central Profile Transfer Hub -->
-  <circle cx="356" cy="186" r="14" fill="#FFFFFF" stroke="#181816" stroke-width="3.5"/>
-  <circle cx="356" cy="186" r="5" fill="#D9381E"/>
+  <path d="M 72 122 L 454 122 L 560 112" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 92 266 L 548 266 L 598 232" fill="none" stroke="#D97706" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 140 186 L 560 186" fill="none" stroke="#059669" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 356 122 L 356 266" fill="none" stroke="#181816" stroke-width="4" opacity="0.5"/>
+  <circle r="5" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"><animateMotion dur="5.5s" repeatCount="indefinite" path="M 72 122 L 454 122 L 560 112"/></circle>
+  <circle r="5" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"><animateMotion dur="6.8s" repeatCount="indefinite" path="M 598 232 L 548 266 L 92 266"/></circle>
+  <circle r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"><animateMotion dur="4.9s" repeatCount="indefinite" path="M 140 186 L 560 186"/></circle>
+  <line x1="356" y1="186" x2="240" y2="186" stroke="#D9381E" stroke-width="2.2" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.1s" repeatCount="indefinite"/></line>
+  <circle cx="356" cy="186" r="14" fill="#FFFFFF" stroke="#181816" stroke-width="3.5"/><circle cx="356" cy="186" r="5" fill="#D9381E"/>
   <text x="356" y="164" text-anchor="middle" font-family="'Bricolage Grotesque', 'DM Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#181816">CORE HUB</text>
-
-  <!-- Active Push Expanding Ring -->
-  <circle cx="118" cy="122" r="11" fill="none" stroke="#D9381E" stroke-width="2" opacity="0.9">
-    <animate attributeName="r" values="9;24;9" dur="2.1s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.95;0;0.95" dur="2.1s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Repository Stations -->
-  <g>
-      <circle cx="118" cy="122" r="8.5" fill="#D9381E" stroke="#FFFFFF" stroke-width="2.5"/>
-      <text x="118" y="102" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#D9381E">moly</text>
-    </g>
-  <g>
-      <circle cx="158" cy="266" r="6.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
-      <text x="158" y="290" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">Finteruck</text>
-    </g>
-  <g>
-      <circle cx="298" cy="266" r="6.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
-      <text x="298" y="290" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">LiveColab</text>
-    </g>
-  <g>
-      <circle cx="240" cy="186" r="6.5" fill="#FFFFFF" stroke="#10B981" stroke-width="3"/>
-      <text x="240" y="164" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">BajajFin</text>
-    </g>
-  <g>
-      <circle cx="454" cy="266" r="6.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
-      <text x="454" y="290" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">simpcrick8</text>
-    </g>
-  <g>
-      <circle cx="454" cy="122" r="6.5" fill="#FFFFFF" stroke="#3B82F6" stroke-width="3"/>
-      <text x="454" y="102" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">HIMS</text>
-    </g>
-  <g>
-      <circle cx="560" cy="186" r="6.5" fill="#FFFFFF" stroke="#A855F7" stroke-width="3"/>
-      <text x="560" y="212" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">DocReader</text>
-    </g>
-  <g>
-      <circle cx="560" cy="112" r="6.5" fill="#FFFFFF" stroke="#EF4444" stroke-width="3"/>
-      <text x="560" y="94" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">EverydayAlly</text>
-    </g>
-
-  <!-- Live Arrivals Panel -->
+  <circle cx="240" cy="186" r="11" fill="none" stroke="#D9381E" stroke-width="2"><animate attributeName="r" values="9;24;9" dur="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.95;0;0.95" dur="2.1s" repeatCount="indefinite"/></circle>
+  <circle cx="118" cy="122" r="6.5" fill="#FFFFFF" stroke="#10B981" stroke-width="3"/>
+      <text x="118" y="102" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">BajajFin</text><circle cx="158" cy="266" r="6.5" fill="#FFFFFF" stroke="#A855F7" stroke-width="3"/>
+      <text x="158" y="290" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">DocReader</text><circle cx="298" cy="266" r="6.5" fill="#FFFFFF" stroke="#EF4444" stroke-width="3"/>
+      <text x="298" y="290" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">EverydayAlly</text><circle cx="240" cy="186" r="8.5" fill="#D9381E" stroke="#FFFFFF" stroke-width="2.5"/>
+      <text x="240" y="164" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#D9381E">Finteruck</text><circle cx="454" cy="266" r="6.5" fill="#FFFFFF" stroke="#3B82F6" stroke-width="3"/>
+      <text x="454" y="290" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">HIMS</text><circle cx="454" cy="122" r="6.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
+      <text x="454" y="102" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">LiveColab</text><circle cx="560" cy="186" r="6.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
+      <text x="560" y="212" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">shubham-rai…</text><circle cx="560" cy="112" r="6.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
+      <text x="560" y="94" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#181816">simpcrick8</text>
   <rect x="672" y="78" width="246" height="224" rx="8" fill="#FFFFFF" stroke="#DDD7C9" stroke-width="1"/>
   <text x="690" y="102" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" font-weight="700" fill="#66635B">LIVE PUSH ARRIVALS</text>
-  <line x1="690" y1="111" x2="900" y2="111" stroke="#DDD7C9" stroke-width="0.8"/>
-  
-      <rect x="690" y="120" width="212" height="30" rx="5" fill="#FEF2F0" stroke="#D9381E" stroke-width="1.2"/>
-      <circle cx="705" cy="135" r="4.5" fill="#3B82F6"/>
-      <text x="717" y="139" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#181816">moly</text>
-      <text x="892" y="139" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#D9381E">TODAY</text>
-    
-      <rect x="690" y="158" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
+  <line x1="690" y1="111" x2="900" y2="111" stroke="#DDD7C9" stroke-width="0.8"/><rect x="690" y="120" width="212" height="30" rx="5" fill="#FEF2F0" stroke="#D9381E" stroke-width="1.2"/>
+      <circle cx="705" cy="135" r="4.5" fill="#F59E0B"/>
+      <text x="717" y="139" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#181816">Finteruck</text>
+      <text x="892" y="139" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#D9381E">2d AGO</text><rect x="690" y="158" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
       <circle cx="705" cy="173" r="4.5" fill="#F59E0B"/>
-      <text x="717" y="177" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">Finteruck</text>
-      <text x="892" y="177" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">2d AGO</text>
-    
-      <rect x="690" y="196" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
+      <text x="717" y="177" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">LiveColab</text>
+      <text x="892" y="177" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">7d AGO</text><rect x="690" y="196" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
       <circle cx="705" cy="211" r="4.5" fill="#F59E0B"/>
-      <text x="717" y="215" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">LiveColab</text>
-      <text x="892" y="215" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">7d AGO</text>
-    
-      <rect x="690" y="234" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
+      <text x="717" y="215" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">shubham-rai…</text>
+      <text x="892" y="215" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">7d AGO</text><rect x="690" y="234" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
       <circle cx="705" cy="249" r="4.5" fill="#10B981"/>
       <text x="717" y="253" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">BajajFin</text>
-      <text x="892" y="253" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">8d AGO</text>
-    
+      <text x="892" y="253" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">7d AGO</text>
   <text x="690" y="286" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#66635B">AUTO-SYNCED · 8 REPOS TRACKED</text>
-
-  <!-- Bottom Legend -->
-  <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#66635B">
-    <rect x="42" y="317" width="12" height="5" rx="2" fill="#2563EB"/><text x="60" y="323">TypeScript Line</text>
-    <rect x="176" y="317" width="12" height="5" rx="2" fill="#D97706"/><text x="194" y="323">JavaScript Line</text>
-    <rect x="310" y="317" width="12" height="5" rx="2" fill="#059669"/><text x="328" y="323">Python / Kotlin</text>
-    <text x="918" y="323" text-anchor="end">PUSH ANY REPO TO REROUTE EXPRESS</text>
-  </g>
 </svg>
