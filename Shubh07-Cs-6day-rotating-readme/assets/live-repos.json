@@ -1,0 +1,94 @@
+{
+  "updatedAt": "2026-12-26T19:19:05.740Z",
+  "user": "Shubh07-Cs",
+  "repos": [
+    {
+      "id": "moly",
+      "label": "moly",
+      "fullName": "moly",
+      "language": "TypeScript",
+      "pushedDate": "2026-12-26",
+      "daysAgo": 0,
+      "sizeKb": 24282,
+      "url": "https://github.com/Shubh07-Cs/moly",
+      "summary": "Open-source agentic development environment (ADE)."
+    },
+    {
+      "id": "finteruck",
+      "label": "Finteruck",
+      "fullName": "Finteruck",
+      "language": "JavaScript",
+      "pushedDate": "2026-12-24",
+      "daysAgo": 2,
+      "sizeKb": 313,
+      "url": "https://github.com/Shubh07-Cs/Finteruck",
+      "summary": "Active JavaScript repository pushed 2 days ago."
+    },
+    {
+      "id": "collab",
+      "label": "LiveColab",
+      "fullName": "LiveColaborativeEditor",
+      "language": "JavaScript",
+      "pushedDate": "2026-12-19",
+      "daysAgo": 7,
+      "sizeKb": 6811,
+      "url": "https://github.com/Shubh07-Cs/LiveColaborativeEditor",
+      "summary": "Two dashboards, one shared real-time writing stage."
+    },
+    {
+      "id": "bajajfin",
+      "label": "BajajFin",
+      "fullName": "BajajFin",
+      "language": "Python",
+      "pushedDate": "2026-12-18",
+      "daysAgo": 8,
+      "sizeKb": 520,
+      "url": "https://github.com/Shubh07-Cs/BajajFin",
+      "summary": "Semantic search system built with LLMs for Bajaj Finserv."
+    },
+    {
+      "id": "simpcrick8",
+      "label": "simpcrick8",
+      "fullName": "simpcrick8",
+      "language": "JavaScript",
+      "pushedDate": "2026-12-17",
+      "daysAgo": 9,
+      "sizeKb": 4372,
+      "url": "https://github.com/Shubh07-Cs/simpcrick8",
+      "summary": "Cricket game built with the MERN stack."
+    },
+    {
+      "id": "hims",
+      "label": "HIMS",
+      "fullName": "Hospital-Information-Management-System",
+      "language": "TypeScript",
+      "pushedDate": "2026-12-16",
+      "daysAgo": 10,
+      "sizeKb": 463,
+      "url": "https://github.com/Shubh07-Cs/Hospital-Information-Management-System",
+      "summary": "Hospital patient journey MVP: booking, beds, billing & discharge."
+    },
+    {
+      "id": "docreader",
+      "label": "DocReader",
+      "fullName": "DocReader",
+      "language": "Kotlin",
+      "pushedDate": "2026-12-15",
+      "daysAgo": 11,
+      "sizeKb": 28657,
+      "url": "https://github.com/Shubh07-Cs/DocReader",
+      "summary": "Android app to view all types of documents."
+    },
+    {
+      "id": "everyday",
+      "label": "EverydayAlly",
+      "fullName": "Everyday-Ally",
+      "language": "HTML",
+      "pushedDate": "2026-12-15",
+      "daysAgo": 11,
+      "sizeKb": 57,
+      "url": "https://github.com/Shubh07-Cs/Everyday-Ally",
+      "summary": "Live camera feed analysis and response assistant."
+    }
+  ]
+}
