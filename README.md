@@ -1,14 +1,14 @@
 <a href="https://github.com/Shubh07-Cs?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-light.svg">
-  <img alt="Shubham Kumar Rai — Push-Driven Neural Web (Day 6 of 6)" src="./assets/neural-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/transit-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/transit-light.svg">
+  <img alt="Shubham Kumar Rai — Repo Transit Metro Map (Day 1 of 6)" src="./assets/transit-light.svg" width="100%">
 </picture>
 </a>
 
 <br>
 
-<sub><strong>Day 6 of 6 · Push-Driven Neural Web</strong> · Tomorrow: <strong>Repo Transit Metro Map</strong> · Latest push: <a href="https://github.com/Shubh07-Cs/Finteruck"><strong>Finteruck</strong></a> (2d AGO) · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
+<sub><strong>Day 1 of 6 · Repo Transit Metro Map</strong> · Tomorrow: <strong>Live Push Gravity Well</strong> · Latest push: <a href="https://github.com/Shubh07-Cs/Finteruck"><strong>Finteruck</strong></a> (2d AGO) · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
 
 ### About
 
@@ -22,8 +22,8 @@ Currently building **Hospital IMS & applied AI experiments**.
 | :--- | :--- | :--- | :--- |
 | [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 2d AGO |
 | [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 7d AGO |
-| [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 7d AGO |
-| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 7d AGO |
+| [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 8d AGO |
+| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 8d AGO |
 | [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 9d AGO |
 | [**Hospital-Information-Management-System**](https://github.com/Shubh07-Cs/Hospital-Information-Management-System) | a working MVP of a Hospital Information Management System (HIMS) that supports the patient | `TypeScript` | 10d AGO |
 
