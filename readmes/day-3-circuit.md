@@ -21,10 +21,10 @@ Currently building **Hospital IMS & applied AI experiments**.
 | Repository | Summary | Stack | Last Push |
 | :--- | :--- | :--- | :--- |
 | [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 3d AGO |
-| [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 7d AGO |
-| [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 8d AGO |
-| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 8d AGO |
-| [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 9d AGO |
+| [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 8d AGO |
+| [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 9d AGO |
+| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 9d AGO |
+| [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 10d AGO |
 | [**Hospital-Information-Management-System**](https://github.com/Shubh07-Cs/Hospital-Information-Management-System) | a working MVP of a Hospital Information Management System (HIMS) that supports the patient | `TypeScript` | 11d AGO |
 
 <details>
