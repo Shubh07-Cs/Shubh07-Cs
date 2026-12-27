@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:30:09.012Z",
+  "updatedAt": "2026-12-27T12:51:11.601Z",
   "user": "Shubh07-Cs",
   "repos": [
     {
@@ -8,7 +8,7 @@
       "fullName": "Finteruck",
       "language": "JavaScript",
       "pushedDate": "2026-12-24",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "sizeKb": 313,
       "url": "https://github.com/Shubh07-Cs/Finteruck",
       "summary": "Active repository"
@@ -63,7 +63,7 @@
       "fullName": "Hospital-Information-Management-System",
       "language": "TypeScript",
       "pushedDate": "2026-12-16",
-      "daysAgo": 10,
+      "daysAgo": 11,
       "sizeKb": 463,
       "url": "https://github.com/Shubh07-Cs/Hospital-Information-Management-System",
       "summary": "a working MVP of a Hospital Information Management System (HIMS) that supports the patient"
@@ -85,7 +85,7 @@
       "fullName": "DocReader",
       "language": "Kotlin",
       "pushedDate": "2026-12-15",
-      "daysAgo": 11,
+      "daysAgo": 12,
       "sizeKb": 28657,
       "url": "https://github.com/Shubh07-Cs/DocReader",
       "summary": "An app to view all types of documents"
