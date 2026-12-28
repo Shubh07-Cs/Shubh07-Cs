@@ -1,14 +1,14 @@
 <a href="https://github.com/Shubh07-Cs?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/transit-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/transit-light.svg">
-  <img alt="Shubham Kumar Rai — Repo Transit Metro Map (Day 1 of 6)" src="./assets/transit-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/gravity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/gravity-light.svg">
+  <img alt="Shubham Kumar Rai — Live Push Gravity Well (Day 2 of 6)" src="./assets/gravity-light.svg" width="100%">
 </picture>
 </a>
 
 <br>
 
-<sub><strong>Day 1 of 6 · Repo Transit Metro Map</strong> · Tomorrow: <strong>Live Push Gravity Well</strong> · Latest push: <a href="https://github.com/Shubh07-Cs/Finteruck"><strong>Finteruck</strong></a> (3d AGO) · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
+<sub><strong>Day 2 of 6 · Live Push Gravity Well</strong> · Tomorrow: <strong>Push-Reactive PCB Grid</strong> · Latest push: <a href="https://github.com/Shubh07-Cs/Finteruck"><strong>Finteruck</strong></a> (3d AGO) · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
 
 ### About
 
