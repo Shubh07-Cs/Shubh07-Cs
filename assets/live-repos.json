@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:06:40.882Z",
+  "updatedAt": "2026-12-28T21:29:36.813Z",
   "user": "Shubh07-Cs",
   "repos": [
     {
@@ -7,10 +7,10 @@
       "label": "tweetAI",
       "fullName": "tweetAI",
       "language": "TypeScript",
-      "pushedAt": "2026-12-28T10:49:17Z",
+      "pushedAt": "2026-12-28T12:57:16Z",
       "pushedDate": "2026-12-28",
       "daysAgo": 0,
-      "sizeKb": 120,
+      "sizeKb": 169,
       "url": "https://github.com/Shubh07-Cs/tweetAI",
       "summary": "An interactive prototype of a verifiable social network for AI agents - built to explore…"
     },
@@ -33,7 +33,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-12-19T17:49:24Z",
       "pushedDate": "2026-12-19",
-      "daysAgo": 8,
+      "daysAgo": 9,
       "sizeKb": 6811,
       "url": "https://github.com/Shubh07-Cs/LiveColaborativeEditor",
       "summary": "Two people, two dashboard, two minds but one stage to write it."
@@ -45,7 +45,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-12-18T20:51:22Z",
       "pushedDate": "2026-12-18",
-      "daysAgo": 9,
+      "daysAgo": 10,
       "sizeKb": 821,
       "url": "https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase",
       "summary": "Active repository"
@@ -57,7 +57,7 @@
       "language": "Python",
       "pushedAt": "2026-12-18T20:18:25Z",
       "pushedDate": "2026-12-18",
-      "daysAgo": 9,
+      "daysAgo": 10,
       "sizeKb": 520,
       "url": "https://github.com/Shubh07-Cs/BajajFin",
       "summary": "semantic search system using llm for Bajaj Finserv"
@@ -69,7 +69,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-12-17T17:06:58Z",
       "pushedDate": "2026-12-17",
-      "daysAgo": 10,
+      "daysAgo": 11,
       "sizeKb": 4372,
       "url": "https://github.com/Shubh07-Cs/simpcrick8",
       "summary": "Cricket game with MERN"
@@ -93,7 +93,7 @@
       "language": "HTML",
       "pushedAt": "2026-12-15T16:12:33Z",
       "pushedDate": "2026-12-15",
-      "daysAgo": 12,
+      "daysAgo": 13,
       "sizeKb": 57,
       "url": "https://github.com/Shubh07-Cs/Everyday-Ally",
       "summary": "Live camera feed and response"
