@@ -2,7 +2,7 @@
   <rect width="960" height="360" fill="#080C12"/>
   <rect x="18" y="18" width="924" height="324" rx="10" fill="none" stroke="#1E293B" stroke-width="1"/>
   <text x="42" y="48" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4" font-weight="600" fill="#94A3B8">ORBITAL GRAVITY WELL · @Shubh07-Cs</text>
-  <text x="918" y="48" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#F59E0B">INNER RING: FINTERUCK (3d AGO)</text>
+  <text x="918" y="48" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#F59E0B">INNER RING: TWEETAI (15m AGO)</text>
   <line x1="42" y1="62" x2="918" y2="62" stroke="#1E293B" stroke-width="1"/>
   <ellipse cx="316" cy="192" rx="242" ry="124" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
   <ellipse cx="316" cy="192" rx="204" ry="108" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 5"/>
@@ -10,35 +10,35 @@
   <ellipse cx="316" cy="192" rx="86" ry="48" fill="none" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="6 4"><animate attributeName="stroke-dashoffset" from="40" to="0" dur="3.5s" repeatCount="indefinite"/></ellipse>
   <circle r="3" fill="#F59E0B"><animateMotion dur="7s" repeatCount="indefinite" path="M 230 192 a 86,48 0 1,0 172,0 a 86,48 0 1,0 -172,0"/></circle>
   <circle cx="316" cy="192" r="22" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
-  <text x="316" y="195.5" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" fill="#FFFFFF">CORE</text><circle cx="394.6" cy="172.5" r="15" fill="none" stroke="#F59E0B" stroke-width="1.8"><animate attributeName="r" values="12;27;12" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.95;0;0.95" dur="2.2s" repeatCount="indefinite"/></circle>
-      <circle cx="394.6" cy="172.5" r="10.0" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.2"/>
-      <text x="394.6" y="194.5" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#F1F5F9">Finteruck</text>
-      <circle cx="437.0" cy="235.6" r="8.0" fill="#F59E0B" stroke="#080C12" stroke-width="1.5"/>
-      <text x="437.0" y="255.6" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">LiveColab</text>
-      <circle cx="183.7" cy="159.0" r="7.1" fill="#F59E0B" stroke="#080C12" stroke-width="1.5"/>
-      <text x="183.7" y="178.2" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">shubham-rai-…</text>
-      <circle cx="510.0" cy="158.6" r="7.0" fill="#10B981" stroke="#080C12" stroke-width="1.5"/>
-      <text x="510.0" y="177.6" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">BajajFin</text>
-      <circle cx="365.4" cy="296.8" r="7.8" fill="#F59E0B" stroke="#080C12" stroke-width="1.5"/>
-      <text x="365.4" y="316.6" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">simpcrick8</text>
-      <circle cx="143.0" cy="249.2" r="6.9" fill="#3B82F6" stroke="#080C12" stroke-width="1.5"/>
-      <text x="143.0" y="268.1" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">HIMS</text>
-      <circle cx="209.9" cy="80.5" r="6.1" fill="#EF4444" stroke="#080C12" stroke-width="1.5"/>
-      <text x="209.9" y="98.7" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">EverydayAlly</text>
-      <circle cx="511.8" cy="119.1" r="8.5" fill="#A855F7" stroke="#080C12" stroke-width="1.5"/>
-      <text x="511.8" y="139.6" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">DocReader</text>
+  <text x="316" y="195.5" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" fill="#FFFFFF">CORE</text><circle cx="394.6" cy="172.5" r="15" fill="none" stroke="#3B82F6" stroke-width="1.8"><animate attributeName="r" values="12;27;12" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.95;0;0.95" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="394.6" cy="172.5" r="10.0" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2.2"/>
+      <text x="394.6" y="194.5" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#F1F5F9">tweetAI</text>
+      <circle cx="437.0" cy="235.6" r="6.8" fill="#F59E0B" stroke="#080C12" stroke-width="1.5"/>
+      <text x="437.0" y="254.4" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">Finteruck</text>
+      <circle cx="183.7" cy="159.0" r="8.0" fill="#F59E0B" stroke="#080C12" stroke-width="1.5"/>
+      <text x="183.7" y="179.0" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">LiveColab</text>
+      <circle cx="510.0" cy="158.6" r="7.1" fill="#F59E0B" stroke="#080C12" stroke-width="1.5"/>
+      <text x="510.0" y="177.8" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">shubham-rai-…</text>
+      <circle cx="365.4" cy="296.8" r="7.0" fill="#10B981" stroke="#080C12" stroke-width="1.5"/>
+      <text x="365.4" y="315.7" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">BajajFin</text>
+      <circle cx="143.0" cy="249.2" r="7.8" fill="#F59E0B" stroke="#080C12" stroke-width="1.5"/>
+      <text x="143.0" y="269.0" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">simpcrick8</text>
+      <circle cx="209.9" cy="80.5" r="6.9" fill="#3B82F6" stroke="#080C12" stroke-width="1.5"/>
+      <text x="209.9" y="99.5" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">HIMS</text>
+      <circle cx="511.8" cy="119.1" r="6.1" fill="#EF4444" stroke="#080C12" stroke-width="1.5"/>
+      <text x="511.8" y="137.3" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="500" fill="#94A3B8">EverydayAlly</text>
   <rect x="616" y="84" width="302" height="232" rx="8" fill="#0F1622" stroke="#1E293B" stroke-width="1"/>
-  <text x="636" y="109" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" font-weight="700" fill="#94A3B8">GRAVITY WELL TELEMETRY</text><circle cx="640" cy="144" r="4.5" fill="#F59E0B"/>
-      <text x="652" y="148" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#F1F5F9">Finteruck</text>
-      <text x="896" y="148" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#F59E0B">RING 1 · 3d AGO</text>
+  <text x="636" y="109" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2" font-weight="700" fill="#94A3B8">GRAVITY WELL TELEMETRY</text><circle cx="640" cy="144" r="4.5" fill="#3B82F6"/>
+      <text x="652" y="148" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#F1F5F9">tweetAI</text>
+      <text x="896" y="148" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#F59E0B">RING 1 · 15m AGO</text>
       <line x1="636" y1="159" x2="896" y2="159" stroke="#1E293B" stroke-width="0.6"/><circle cx="640" cy="178" r="4.5" fill="#F59E0B"/>
-      <text x="652" y="182" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#F1F5F9">LiveColab</text>
-      <text x="896" y="182" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#94A3B8">RING 2 · 8d AGO</text>
+      <text x="652" y="182" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#F1F5F9">Finteruck</text>
+      <text x="896" y="182" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#94A3B8">RING 2 · 4d AGO</text>
       <line x1="636" y1="193" x2="896" y2="193" stroke="#1E293B" stroke-width="0.6"/><circle cx="640" cy="212" r="4.5" fill="#F59E0B"/>
-      <text x="652" y="216" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#F1F5F9">shubham-rai…</text>
-      <text x="896" y="216" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#94A3B8">RING 2 · 9d AGO</text>
-      <line x1="636" y1="227" x2="896" y2="227" stroke="#1E293B" stroke-width="0.6"/><circle cx="640" cy="246" r="4.5" fill="#10B981"/>
-      <text x="652" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#F1F5F9">BajajFin</text>
+      <text x="652" y="216" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#F1F5F9">LiveColab</text>
+      <text x="896" y="216" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#94A3B8">RING 2 · 8d AGO</text>
+      <line x1="636" y1="227" x2="896" y2="227" stroke="#1E293B" stroke-width="0.6"/><circle cx="640" cy="246" r="4.5" fill="#F59E0B"/>
+      <text x="652" y="250" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#F1F5F9">shubham-rai…</text>
       <text x="896" y="250" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#94A3B8">RING 3 · 9d AGO</text>
       <line x1="636" y1="261" x2="896" y2="261" stroke="#1E293B" stroke-width="0.6"/>
   <text x="636" y="299" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#94A3B8">SIZE = CODEBASE · RADIUS = RECENCY</text>

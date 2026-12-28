@@ -38,7 +38,17 @@ const esc = (s) =>
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;');
 const clip = (s, max) => (s.length > max ? s.slice(0, max - 1).trimEnd() + '…' : s);
-const ago = (d) => (d <= 0 ? 'TODAY' : d === 1 ? '1d AGO' : d + 'd AGO');
+const ago = (timestamp) => {
+  const pushedAt = Date.parse(timestamp);
+  if (!Number.isFinite(pushedAt)) return 'DATE UNKNOWN';
+  const minutes = Math.floor(Math.max(0, Date.now() - pushedAt) / 60000);
+  if (minutes < 1) return 'JUST NOW';
+  if (minutes < 60) return `${minutes}m AGO`;
+  const hours = Math.floor(minutes / 60);
+  if (hours < 24) return `${hours}h AGO`;
+  const days = Math.floor(hours / 24);
+  return days === 1 ? '1d AGO' : `${days}d AGO`;
+};
 
 function shortLabel(name) {
   const map = {
@@ -67,11 +77,12 @@ async function fetchLiveRepos() {
       label: shortLabel(r.name),
       fullName: r.name,
       language: r.language || 'TypeScript',
+      pushedAt: r.pushed_at,
       pushedDate: (r.pushed_at || '').slice(0, 10),
       daysAgo: Math.max(0, Math.floor((Date.now() - Date.parse(r.pushed_at || Date.now())) / 86400000)),
       sizeKb: r.size || 120,
       url: r.html_url,
-      summary: (r.description || 'Active repository').slice(0, 90),
+      summary: clip(r.description || 'Active repository', 90),
     }));
   if (filtered.length === 0) throw new Error('No public repositories found for ' + GH_USER);
   return filtered;
@@ -102,14 +113,14 @@ function transitSvg(repos, theme) {
     return `<rect x="690" y="${ry - 18}" width="212" height="30" rx="5" fill="${top ? (dark ? '#1E293B' : '#FEF2F0') : 'none'}" stroke="${top ? '#D9381E' : border}" stroke-width="${top ? '1.2' : '0.8'}"/>
       <circle cx="705" cy="${ry - 3}" r="4.5" fill="${langColor(r.language)}"/>
       <text x="717" y="${ry + 1}" font-family="${MONO}" font-size="11" font-weight="${top ? '700' : '500'}" fill="${ink}">${esc(clip(r.label, 12))}</text>
-      <text x="892" y="${ry + 1}" text-anchor="end" font-family="${MONO}" font-size="9.5" font-weight="${top ? '700' : '500'}" fill="${top ? '#D9381E' : muted}">${esc(ago(r.daysAgo))}</text>`;
+      <text x="892" y="${ry + 1}" text-anchor="end" font-family="${MONO}" font-size="9.5" font-weight="${top ? '700' : '500'}" fill="${top ? '#D9381E' : muted}">${esc(ago(r.pushedAt))}</text>`;
   }).join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
   <rect width="960" height="360" fill="${bg}"/>
   <rect x="18" y="18" width="924" height="324" rx="10" fill="none" stroke="${border}" stroke-width="1"/>
   <text x="42" y="48" font-family="${MONO}" font-size="10.5" letter-spacing="1.4" font-weight="600" fill="${muted}">UNIVERSAL TRANSIT MAP · @${esc(GH_USER)}</text>
-  <text x="918" y="48" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="700" fill="#D9381E">LATEST PUSH: ${esc(clip(active.label, 14).toUpperCase())} · ${esc(ago(active.daysAgo))}</text>
+  <text x="918" y="48" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="700" fill="#D9381E">LATEST PUSH: ${esc(clip(active.label, 14).toUpperCase())} · ${esc(ago(active.pushedAt))}</text>
   <line x1="42" y1="62" x2="918" y2="62" stroke="${border}" stroke-width="1"/>
   <rect x="42" y="78" width="608" height="224" rx="8" fill="${panel}" stroke="${border}" stroke-width="1"/>
   <path d="M 72 122 L 454 122 L 560 112" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
@@ -164,7 +175,7 @@ function gravitySvg(repos, theme) {
     const y = 148 + i * 34; const rl = i === 0 ? 'RING 1' : i < 3 ? 'RING 2' : 'RING 3';
     return `<circle cx="640" cy="${y - 4}" r="4.5" fill="${langColor(r.language)}"/>
       <text x="652" y="${y}" font-family="${MONO}" font-size="11" font-weight="${i === 0 ? '700' : '500'}" fill="${ink}">${esc(clip(r.label, 12))}</text>
-      <text x="896" y="${y}" text-anchor="end" font-family="${MONO}" font-size="9.5" fill="${i === 0 ? '#F59E0B' : muted}">${rl} · ${esc(ago(r.daysAgo))}</text>
+      <text x="896" y="${y}" text-anchor="end" font-family="${MONO}" font-size="9.5" fill="${i === 0 ? '#F59E0B' : muted}">${rl} · ${esc(ago(r.pushedAt))}</text>
       <line x1="636" y1="${y + 11}" x2="896" y2="${y + 11}" stroke="${border}" stroke-width="0.6"/>`;
   }).join('');
 
@@ -172,7 +183,7 @@ function gravitySvg(repos, theme) {
   <rect width="960" height="360" fill="${bg}"/>
   <rect x="18" y="18" width="924" height="324" rx="10" fill="none" stroke="${border}" stroke-width="1"/>
   <text x="42" y="48" font-family="${MONO}" font-size="10.5" letter-spacing="1.4" font-weight="600" fill="${muted}">ORBITAL GRAVITY WELL · @${esc(GH_USER)}</text>
-  <text x="918" y="48" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="700" fill="#F59E0B">INNER RING: ${esc(clip(active.label, 14).toUpperCase())} (${esc(ago(active.daysAgo))})</text>
+  <text x="918" y="48" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="700" fill="#F59E0B">INNER RING: ${esc(clip(active.label, 14).toUpperCase())} (${esc(ago(active.pushedAt))})</text>
   <line x1="42" y1="62" x2="918" y2="62" stroke="${border}" stroke-width="1"/>
   <ellipse cx="${cx}" cy="${cy}" rx="242" ry="124" fill="none" stroke="${border}" stroke-width="1" stroke-dasharray="4 6"/>
   <ellipse cx="${cx}" cy="${cy}" rx="204" ry="108" fill="none" stroke="${border}" stroke-width="1" stroke-dasharray="4 5"/>
@@ -213,14 +224,14 @@ function circuitSvg(repos, theme) {
       <rect x="${c.x}" y="${c.y}" width="182" height="48" rx="6" fill="${hot ? (dark ? '#112E26' : '#ECFDF5') : panel}" stroke="${hot ? '#10B981' : border}" stroke-width="${hot ? 2 : 1}"/>
       <circle cx="${c.x + 16}" cy="${c.y + 18}" r="4.5" fill="${hot ? '#10B981' : langColor(r.language)}"/>
       <text x="${c.x + 28}" y="${c.y + 22}" font-family="${MONO}" font-size="11" font-weight="700" fill="${ink}">${esc(clip(r.label, 14))}</text>
-      <text x="${c.x + 28}" y="${c.y + 37}" font-family="${MONO}" font-size="9" fill="${hot ? '#10B981' : muted}">${esc(r.language)} · ${esc(ago(r.daysAgo))}</text>`;
+      <text x="${c.x + 28}" y="${c.y + 37}" font-family="${MONO}" font-size="9" fill="${hot ? '#10B981' : muted}">${esc(r.language)} · ${esc(ago(r.pushedAt))}</text>`;
   }).join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
   <rect width="960" height="360" fill="${bg}"/>
   <rect x="18" y="18" width="924" height="324" rx="10" fill="none" stroke="${border}" stroke-width="1"/>
   <text x="42" y="48" font-family="${MONO}" font-size="10.5" letter-spacing="1.4" font-weight="600" fill="${muted}">PCB REPOSITORY BUS · @${esc(GH_USER)}</text>
-  <text x="918" y="48" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="700" fill="#10B981">HOT TRACE: ${esc(clip(active.label, 14).toUpperCase())} · ${esc(ago(active.daysAgo))}</text>
+  <text x="918" y="48" text-anchor="end" font-family="${MONO}" font-size="10.5" font-weight="700" fill="#10B981">HOT TRACE: ${esc(clip(active.label, 14).toUpperCase())} · ${esc(ago(active.pushedAt))}</text>
   <line x1="42" y1="62" x2="918" y2="62" stroke="${border}" stroke-width="1"/>${body}
   <rect x="386" y="132" width="188" height="100" rx="10" fill="${dark ? '#0B231D' : '#10241E'}" stroke="#10B981" stroke-width="2.2"/>
   <text x="480" y="169" text-anchor="middle" font-family="${MONO}" font-size="9.5" letter-spacing="1.4" fill="#6EE7B7">PROFILE CORE</text>
@@ -259,7 +270,7 @@ function radarSvg(repos, theme) {
       <circle cx="477" cy="${y - 3}" r="3.5" fill="${hot ? '#D9381E' : ph}"/>
       <text x="489" y="${y + 1}" font-family="${MONO}" font-size="10.5" font-weight="${hot ? '700' : '500'}" fill="${ink}">${esc(clip(r.label, 14))}</text>
       <text x="642" y="${y + 1}" font-family="${MONO}" font-size="9.5" fill="${muted}">${esc(r.language)}</text>
-      <text x="774" y="${y + 1}" font-family="${MONO}" font-size="9.5" fill="${muted}">${esc(ago(r.daysAgo))}</text>
+      <text x="774" y="${y + 1}" font-family="${MONO}" font-size="9.5" fill="${muted}">${esc(ago(r.pushedAt))}</text>
       <text x="886" y="${y + 1}" text-anchor="end" font-family="${MONO}" font-size="9.5" font-weight="700" fill="${hot ? '#D9381E' : ph}">${hot ? 'LOCKED' : 'TRACK'}</text>`;
   }).join('');
 
@@ -308,7 +319,7 @@ function terraceSvg(repos, theme) {
     return `<rect x="${x}" y="${y}" width="76" height="${h}" rx="3" fill="${hot ? (dark ? '#1E293B' : '#262420') : (dark ? '#161D29' : '#FFFFFF')}" stroke="${hot ? '#D9381E' : border}" stroke-width="${hot ? 2 : 1.1}"/>
       <rect x="${x}" y="${y}" width="76" height="4" fill="${hot ? '#D9381E' : col}"/>${win}
       <text x="${x + 38}" y="${gy + 18}" text-anchor="middle" font-family="${MONO}" font-size="8.6" font-weight="${hot ? '700' : '600'}" fill="${hot ? '#D9381E' : ink}">${esc(clip(r.label, 13))}</text>
-      <text x="${x + 38}" y="${gy + 31}" text-anchor="middle" font-family="${MONO}" font-size="8" fill="${muted}">${esc(ago(r.daysAgo))}</text>`;
+      <text x="${x + 38}" y="${gy + 31}" text-anchor="middle" font-family="${MONO}" font-size="8" fill="${muted}">${esc(ago(r.pushedAt))}</text>`;
   }).join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
@@ -363,7 +374,7 @@ function neuralSvg(repos, theme) {
     return `<rect x="${n.x - 78}" y="${n.y - 21}" width="156" height="42" rx="7" fill="${hot ? (dark ? '#1D2238' : '#EEF2FF') : panel}" stroke="${hot ? h.col : border}" stroke-width="${hot ? 2.2 : 1}"/>
       <circle cx="${n.x - 61}" cy="${n.y}" r="4.5" fill="${h.col}"/>
       <text x="${n.x - 49}" y="${n.y - 2}" font-family="${MONO}" font-size="10.5" font-weight="${hot ? '700' : '600'}" fill="${ink}">${esc(clip(r.label, 12))}</text>
-      <text x="${n.x - 49}" y="${n.y + 12}" font-family="${MONO}" font-size="8.5" fill="${hot ? h.col : muted}">${esc(ago(r.daysAgo))}</text>`;
+      <text x="${n.x - 49}" y="${n.y + 12}" font-family="${MONO}" font-size="8.5" fill="${hot ? h.col : muted}">${esc(ago(r.pushedAt))}</text>`;
   }).join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
@@ -411,7 +422,7 @@ function buildDailyReadme(dayIdx, repos) {
   const latest = repos[0];
   const tabUrl = `https://github.com/${GH_USER}?tab=repositories`;
   const rows = repos.slice(0, 6).map((r) =>
-    `| [**${r.fullName}**](${r.url}) | ${r.summary.replaceAll('|', '/')} | \`${r.language}\` | ${ago(r.daysAgo)} |`
+    `| [**${r.fullName}**](${r.url}) | ${r.summary.replaceAll('|', '/')} | \`${r.language}\` | ${ago(r.pushedAt)} |`
   ).join('\n');
 
   return `<a href="${tabUrl}">
@@ -424,7 +435,12 @@ function buildDailyReadme(dayIdx, repos) {
 
 <br>
 
-<sub><strong>Day ${dayIdx + 1} of 6 · ${esc(item.title)}</strong> · Tomorrow: <strong>${esc(next.title)}</strong> · Latest push: <a href="${esc(latest.url)}"><strong>${esc(latest.fullName)}</strong></a> (${ago(latest.daysAgo)}) · Live across all <a href="${esc(tabUrl)}"><strong>@${esc(GH_USER)}</strong></a> repos</sub>
+<sub><strong>Day ${dayIdx + 1} of 6 · ${esc(item.title)}</strong> · Tomorrow: <strong>${esc(next.title)}</strong> · Auto-refreshes every 15 minutes · Live across all <a href="${esc(tabUrl)}"><strong>@${esc(GH_USER)}</strong></a> repos</sub>
+
+### ⚡ Latest Push Signal
+
+> **[${esc(latest.fullName)}](${esc(latest.url)})** · \`${esc(latest.language)}\` · **${ago(latest.pushedAt)}**<br>
+> ${esc(latest.summary)}
 
 ### About
 

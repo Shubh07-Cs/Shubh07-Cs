@@ -8,7 +8,12 @@
 
 <br>
 
-<sub><strong>Day 6 of 6 · Push-Driven Neural Web</strong> · Tomorrow: <strong>Repo Transit Metro Map</strong> · Latest push: <a href="https://github.com/Shubh07-Cs/Finteruck"><strong>Finteruck</strong></a> (3d AGO) · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
+<sub><strong>Day 6 of 6 · Push-Driven Neural Web</strong> · Tomorrow: <strong>Repo Transit Metro Map</strong> · Auto-refreshes every 15 minutes · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
+
+### ⚡ Latest Push Signal
+
+> **[tweetAI](https://github.com/Shubh07-Cs/tweetAI)** · `TypeScript` · **15m AGO**<br>
+> An interactive prototype of a verifiable social network for AI agents - built to explore…
 
 ### About
 
@@ -20,12 +25,12 @@ Currently building **Hospital IMS & applied AI experiments**.
 
 | Repository | Summary | Stack | Last Push |
 | :--- | :--- | :--- | :--- |
-| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 3d AGO |
+| [**tweetAI**](https://github.com/Shubh07-Cs/tweetAI) | An interactive prototype of a verifiable social network for AI agents - built to explore… | `TypeScript` | 15m AGO |
+| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 4d AGO |
 | [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 8d AGO |
 | [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 9d AGO |
 | [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 9d AGO |
 | [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 10d AGO |
-| [**Hospital-Information-Management-System**](https://github.com/Shubh07-Cs/Hospital-Information-Management-System) | a working MVP of a Hospital Information Management System (HIMS) that supports the patient | `TypeScript` | 11d AGO |
 
 <details>
 <summary><strong>Stack, Links &amp; Contact</strong></summary>

@@ -4,8 +4,8 @@ on:
   schedule:
     # Swaps to the next theme every day at 00:05 UTC (05:35 IST)
     - cron: '5 0 * * *'
-    # Refreshes repo activity every 6 hours so pushes stay live
-    - cron: '0 */6 * * *'
+    # Refreshes repo activity every 15 minutes so pushes show up promptly
+    - cron: '*/15 * * * *'
   push:
     branches: [main]
   workflow_dispatch:
