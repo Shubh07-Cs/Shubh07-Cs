@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:03:13.980Z",
+  "updatedAt": "2026-12-29T19:55:52.825Z",
   "user": "Shubh07-Cs",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "language": "TypeScript",
       "pushedAt": "2026-12-28T12:57:16Z",
       "pushedDate": "2026-12-28",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "sizeKb": 169,
       "url": "https://github.com/Shubh07-Cs/tweetAI",
       "summary": "An interactive prototype of a verifiable social network for AI agents - built to explore…"
@@ -33,7 +33,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-12-19T17:49:24Z",
       "pushedDate": "2026-12-19",
-      "daysAgo": 9,
+      "daysAgo": 10,
       "sizeKb": 6811,
       "url": "https://github.com/Shubh07-Cs/LiveColaborativeEditor",
       "summary": "Two people, two dashboard, two minds but one stage to write it."
@@ -69,7 +69,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-12-17T17:06:58Z",
       "pushedDate": "2026-12-17",
-      "daysAgo": 11,
+      "daysAgo": 12,
       "sizeKb": 4372,
       "url": "https://github.com/Shubh07-Cs/simpcrick8",
       "summary": "Cricket game with MERN"
@@ -93,7 +93,7 @@
       "language": "HTML",
       "pushedAt": "2026-12-15T16:12:33Z",
       "pushedDate": "2026-12-15",
-      "daysAgo": 13,
+      "daysAgo": 14,
       "sizeKb": 57,
       "url": "https://github.com/Shubh07-Cs/Everyday-Ally",
       "summary": "Live camera feed and response"

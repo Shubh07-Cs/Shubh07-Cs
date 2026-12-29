@@ -2,7 +2,7 @@
   <rect width="960" height="360" fill="#F6F3EC"/>
   <rect x="18" y="18" width="924" height="324" rx="10" fill="none" stroke="#DDD7C9" stroke-width="1"/>
   <text x="42" y="48" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.4" font-weight="600" fill="#66635B">UNIVERSAL TRANSIT MAP · @Shubh07-Cs</text>
-  <text x="918" y="48" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#D9381E">LATEST PUSH: TWEETAI · 23h AGO</text>
+  <text x="918" y="48" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#D9381E">LATEST PUSH: TWEETAI · 1d AGO</text>
   <line x1="42" y1="62" x2="918" y2="62" stroke="#DDD7C9" stroke-width="1"/>
   <rect x="42" y="78" width="608" height="224" rx="8" fill="#FFFFFF" stroke="#DDD7C9" stroke-width="1"/>
   <path d="M 72 122 L 454 122 L 560 112" fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
@@ -30,13 +30,13 @@
   <line x1="690" y1="111" x2="900" y2="111" stroke="#DDD7C9" stroke-width="0.8"/><rect x="690" y="120" width="212" height="30" rx="5" fill="#FEF2F0" stroke="#D9381E" stroke-width="1.2"/>
       <circle cx="705" cy="135" r="4.5" fill="#3B82F6"/>
       <text x="717" y="139" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#181816">tweetAI</text>
-      <text x="892" y="139" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#D9381E">23h AGO</text><rect x="690" y="158" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
+      <text x="892" y="139" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" fill="#D9381E">1d AGO</text><rect x="690" y="158" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
       <circle cx="705" cy="173" r="4.5" fill="#F59E0B"/>
       <text x="717" y="177" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">Finteruck</text>
       <text x="892" y="177" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">5d AGO</text><rect x="690" y="196" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
       <circle cx="705" cy="211" r="4.5" fill="#F59E0B"/>
       <text x="717" y="215" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">LiveColab</text>
-      <text x="892" y="215" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">9d AGO</text><rect x="690" y="234" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
+      <text x="892" y="215" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">10d AGO</text><rect x="690" y="234" width="212" height="30" rx="5" fill="none" stroke="#DDD7C9" stroke-width="0.8"/>
       <circle cx="705" cy="249" r="4.5" fill="#F59E0B"/>
       <text x="717" y="253" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#181816">shubham-rai…</text>
       <text x="892" y="253" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#66635B">10d AGO</text>
