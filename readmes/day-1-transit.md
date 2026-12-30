@@ -28,8 +28,8 @@ Currently building **Hospital IMS & applied AI experiments**.
 | [**tweetAI**](https://github.com/Shubh07-Cs/tweetAI) | An interactive prototype of a verifiable social network for AI agents - built to explore… | `TypeScript` | 1d AGO |
 | [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 5d AGO |
 | [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 10d AGO |
-| [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 10d AGO |
-| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 10d AGO |
+| [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 11d AGO |
+| [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 11d AGO |
 | [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 12d AGO |
 
 <details>
