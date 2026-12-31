@@ -21,13 +21,13 @@
       <text x="383" y="114" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">12d AGO</text><rect x="354" y="147" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
       <circle cx="371" cy="168" r="4.5" fill="#A855F7"/>
       <text x="383" y="166" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#161622">EverydayAlly</text>
-      <text x="383" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">15d AGO</text><rect x="354" y="213" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
+      <text x="383" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">16d AGO</text><rect x="354" y="213" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
       <circle cx="371" cy="234" r="4.5" fill="#F59E0B"/>
       <text x="383" y="232" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#161622">Finteruck</text>
-      <text x="383" y="246" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">6d AGO</text><rect x="354" y="279" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
+      <text x="383" y="246" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">7d AGO</text><rect x="354" y="279" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
       <circle cx="371" cy="300" r="4.5" fill="#3B82F6"/>
       <text x="383" y="298" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#161622">HIMS</text>
-      <text x="383" y="312" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">14d AGO</text><rect x="640" y="81" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
+      <text x="383" y="312" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">15d AGO</text><rect x="640" y="81" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
       <circle cx="657" cy="102" r="4.5" fill="#F59E0B"/>
       <text x="669" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#161622">LiveColab</text>
       <text x="669" y="114" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">11d AGO</text><rect x="640" y="147" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
@@ -36,8 +36,8 @@
       <text x="669" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">12d AGO</text><rect x="640" y="213" width="156" height="42" rx="7" fill="#FFFFFF" stroke="#DCDCE8" stroke-width="1"/>
       <circle cx="657" cy="234" r="4.5" fill="#F59E0B"/>
       <text x="669" y="232" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#161622">simpcrick8</text>
-      <text x="669" y="246" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">13d AGO</text><rect x="640" y="279" width="156" height="42" rx="7" fill="#EEF2FF" stroke="#3B82F6" stroke-width="2.2"/>
+      <text x="669" y="246" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#5F6275">14d AGO</text><rect x="640" y="279" width="156" height="42" rx="7" fill="#EEF2FF" stroke="#3B82F6" stroke-width="2.2"/>
       <circle cx="657" cy="300" r="4.5" fill="#3B82F6"/>
       <text x="669" y="298" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#161622">tweetAI</text>
-      <text x="669" y="312" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#3B82F6">2d AGO</text>
+      <text x="669" y="312" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="#3B82F6">3d AGO</text>
 </svg>

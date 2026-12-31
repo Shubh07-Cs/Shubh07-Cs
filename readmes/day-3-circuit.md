@@ -12,7 +12,7 @@
 
 ### ⚡ Latest Push Signal
 
-> **[tweetAI](https://github.com/Shubh07-Cs/tweetAI)** · `TypeScript` · **2d AGO**<br>
+> **[tweetAI](https://github.com/Shubh07-Cs/tweetAI)** · `TypeScript` · **3d AGO**<br>
 > An interactive prototype of a verifiable social network for AI agents - built to explore…
 
 ### About
@@ -25,12 +25,12 @@ Currently building **Hospital IMS & applied AI experiments**.
 
 | Repository | Summary | Stack | Last Push |
 | :--- | :--- | :--- | :--- |
-| [**tweetAI**](https://github.com/Shubh07-Cs/tweetAI) | An interactive prototype of a verifiable social network for AI agents - built to explore… | `TypeScript` | 2d AGO |
-| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 6d AGO |
+| [**tweetAI**](https://github.com/Shubh07-Cs/tweetAI) | An interactive prototype of a verifiable social network for AI agents - built to explore… | `TypeScript` | 3d AGO |
+| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 7d AGO |
 | [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 11d AGO |
 | [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 12d AGO |
 | [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 12d AGO |
-| [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 13d AGO |
+| [**simpcrick8**](https://github.com/Shubh07-Cs/simpcrick8) | Cricket game with MERN | `JavaScript` | 14d AGO |
 
 <details>
 <summary><strong>Stack, Links &amp; Contact</strong></summary>
