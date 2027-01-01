@@ -1,14 +1,14 @@
 <a href="https://github.com/Shubh07-Cs?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terrace-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terrace-light.svg">
-  <img alt="Shubham Kumar Rai — Living Commit Skyline (Day 5 of 6)" src="./assets/terrace-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neural-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neural-light.svg">
+  <img alt="Shubham Kumar Rai — Push-Driven Neural Web (Day 6 of 6)" src="./assets/neural-light.svg" width="100%">
 </picture>
 </a>
 
 <br>
 
-<sub><strong>Day 5 of 6 · Living Commit Skyline</strong> · Tomorrow: <strong>Push-Driven Neural Web</strong> · Auto-refreshes every 15 minutes · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
+<sub><strong>Day 6 of 6 · Push-Driven Neural Web</strong> · Tomorrow: <strong>Repo Transit Metro Map</strong> · Auto-refreshes every 15 minutes · Live across all <a href="https://github.com/Shubh07-Cs?tab=repositories"><strong>@Shubh07-Cs</strong></a> repos</sub>
 
 ### ⚡ Latest Push Signal
 
