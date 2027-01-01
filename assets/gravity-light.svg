@@ -33,7 +33,7 @@
       <text x="896" y="148" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#F59E0B">RING 1 · 3d AGO</text>
       <line x1="636" y1="159" x2="896" y2="159" stroke="#D9DFE8" stroke-width="0.6"/><circle cx="640" cy="178" r="4.5" fill="#F59E0B"/>
       <text x="652" y="182" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#14171F">Finteruck</text>
-      <text x="896" y="182" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#5E6573">RING 2 · 7d AGO</text>
+      <text x="896" y="182" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#5E6573">RING 2 · 8d AGO</text>
       <line x1="636" y1="193" x2="896" y2="193" stroke="#D9DFE8" stroke-width="0.6"/><circle cx="640" cy="212" r="4.5" fill="#F59E0B"/>
       <text x="652" y="216" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="500" fill="#14171F">LiveColab</text>
       <text x="896" y="216" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#5E6573">RING 2 · 12d AGO</text>

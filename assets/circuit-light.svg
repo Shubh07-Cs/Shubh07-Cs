@@ -18,12 +18,12 @@
       <rect x="52" y="142" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
       <circle cx="68" cy="160" r="4.5" fill="#F59E0B"/>
       <text x="80" y="164" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">Finteruck</text>
-      <text x="80" y="179" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">JavaScript · 7d AGO</text><path d="M 726 166 L 648 166 L 648 170 L 574 170" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="80" y="179" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">JavaScript · 8d AGO</text><path d="M 726 166 L 648 166 L 648 170 L 574 170" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linejoin="round"/>
       <circle r="2.6" fill="#3B82F6"><animateMotion dur="6.3s" repeatCount="indefinite" path="M 726 166 L 648 166 L 648 170 L 574 170"/></circle>
       <rect x="726" y="142" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
       <circle cx="742" cy="160" r="4.5" fill="#3B82F6"/>
       <text x="754" y="164" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#111D19">HIMS</text>
-      <text x="754" y="179" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">TypeScript · 15d AGO</text><path d="M 234 228 L 312 228 L 312 192 L 386 192" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="754" y="179" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#4E6B62">TypeScript · 16d AGO</text><path d="M 234 228 L 312 228 L 312 192 L 386 192" fill="none" stroke="#B7CBC3" stroke-width="1.6" stroke-linejoin="round"/>
       <circle r="2.6" fill="#F59E0B"><animateMotion dur="6.9s" repeatCount="indefinite" path="M 234 228 L 312 228 L 312 192 L 386 192"/></circle>
       <rect x="52" y="204" width="182" height="48" rx="6" fill="#FFFFFF" stroke="#C9D8D2" stroke-width="1"/>
       <circle cx="68" cy="222" r="4.5" fill="#F59E0B"/>

@@ -26,7 +26,7 @@ Currently building **Hospital IMS & applied AI experiments**.
 | Repository | Summary | Stack | Last Push |
 | :--- | :--- | :--- | :--- |
 | [**tweetAI**](https://github.com/Shubh07-Cs/tweetAI) | An interactive prototype of a verifiable social network for AI agents - built to explore… | `TypeScript` | 3d AGO |
-| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 7d AGO |
+| [**Finteruck**](https://github.com/Shubh07-Cs/Finteruck) | Active repository | `JavaScript` | 8d AGO |
 | [**LiveColaborativeEditor**](https://github.com/Shubh07-Cs/LiveColaborativeEditor) | Two people, two dashboard, two minds but one stage to write it. | `JavaScript` | 12d AGO |
 | [**shubham-rai-portfolio-showcase**](https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase) | Active repository | `JavaScript` | 13d AGO |
 | [**BajajFin**](https://github.com/Shubh07-Cs/BajajFin) | semantic search system using llm for Bajaj Finserv | `Python` | 13d AGO |
