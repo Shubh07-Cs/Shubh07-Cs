@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:02:54.071Z",
+  "updatedAt": "2027-01-02T00:42:14.725Z",
   "user": "Shubh07-Cs",
   "repos": [
     {
@@ -45,7 +45,7 @@
       "language": "JavaScript",
       "pushedAt": "2026-12-18T20:51:22Z",
       "pushedDate": "2026-12-18",
-      "daysAgo": 13,
+      "daysAgo": 14,
       "sizeKb": 821,
       "url": "https://github.com/Shubh07-Cs/shubham-rai-portfolio-showcase",
       "summary": "Active repository"
@@ -57,7 +57,7 @@
       "language": "Python",
       "pushedAt": "2026-12-18T20:18:25Z",
       "pushedDate": "2026-12-18",
-      "daysAgo": 13,
+      "daysAgo": 14,
       "sizeKb": 520,
       "url": "https://github.com/Shubh07-Cs/BajajFin",
       "summary": "semantic search system using llm for Bajaj Finserv"
